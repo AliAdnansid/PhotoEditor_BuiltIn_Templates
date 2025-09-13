@@ -8,6 +8,7 @@
     "airtable": "^0.11.4",
     "chroma-js": "^2.4.2",
     "classnames": "^2.3.1",
+    "lucide-react": "^0.544.0",
     "react": "^17.0.2",
     "react-colorful": "^5.5.1",
     "react-div-100vh": "^0.7.0",
