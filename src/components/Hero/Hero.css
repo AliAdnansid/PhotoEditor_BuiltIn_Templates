@@ -4,7 +4,7 @@
   margin-left: calc(-50vw + 50%); /* Remove parent padding/margin if needed */
   margin-right: calc(-50vw + 50%);
   min-height: 400px;
-  background: linear-gradient(to right, #6fa5fc, #3167db);
+  background: linear-gradient(to right, #6fa5fc, #00adef);
   color: #ffffff;
   border-radius: 0; /* Remove inherit if you want square corners */
   box-sizing: border-box;
@@ -53,6 +53,7 @@
   flex: 1;
   max-width: 36rem;
   color: #ffffff;
+  
   
 }
 

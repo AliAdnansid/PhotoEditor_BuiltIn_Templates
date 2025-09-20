@@ -1,36 +1,46 @@
 import CanvaClone from './components/CanvaClone/CanvaClone';
 import Home from './components/Home/Home';
 import React from 'react';
+import logo from './logo.png';
 import { BrowserRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';
 import './App.css';
 
 function NavBar() {
   const location = useLocation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
-  
+  const navigate = require('react-router-dom').useNavigate(); // Add this line
+
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
   };
-  
+
   const closeMobileMenu = () => {
     setIsMobileMenuOpen(false);
   };
-  
+
+  const handleDesignToolClick = () => {
+    navigate('/editor');
+    closeMobileMenu();
+  };
+
   return (
     <>
       <nav className="main-navigation">
         <div className="nav-container">
           <div className="logo">
-            <div className="logo-icon">V</div>
+            <div className='logo-icon'> 
+              V
+              {/* <img src={logo}></img> */}
+            </div>
             <span className="logo-text">VIETAd</span>
           </div>
-          
+
           <div className="search-bar">
             <input type="text" placeholder="Search for products or templates" />
           </div>
-          
+
           <div className="nav-right">
-            <button className="design-tool-btn">Design Tool</button>
+            <button className="design-tool-btn" onClick={handleDesignToolClick}>Design Tool</button>
             <button className="wishlist-btn">❤️ Wishlist</button>
             <button className="cart-btn" style={{color: 'white'}}>
               🛒
@@ -42,7 +52,7 @@ function NavBar() {
               <span className="dropdown-arrow">▼</span>
             </div>
           </div>
-          
+
           <button 
             className="mobile-menu-toggle"
             onClick={toggleMobileMenu}
@@ -51,20 +61,20 @@ function NavBar() {
           </button>
         </div>
       </nav>
-      
+
       {/* Mobile Menu Overlay */}
       <div 
         className={`mobile-menu-overlay ${isMobileMenuOpen ? 'open' : ''}`}
         onClick={closeMobileMenu}
       ></div>
-      
+
       {/* Mobile Menu Sidebar */}
       <div className={`mobile-menu ${isMobileMenuOpen ? 'open' : ''}`}>
         <div className="mobile-search-bar">
           <input type="text" placeholder="Search for products or templates" />
         </div>
         <div className="mobile-nav-actions">
-          <button className="design-tool-btn">Design Tool</button>
+          <button className="design-tool-btn" onClick={handleDesignToolClick}>Design Tool</button>
           <button className="wishlist-btn">❤️ Wishlist</button>
           <button className="cart-btn">
             🛒 Cart
