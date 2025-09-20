@@ -28,23 +28,48 @@ function Home() {
 
   return (
     <div className="home-container">
-      <h1>Welcome to Photo Editor</h1>
-      <p className="website-description">Your one-stop solution for creating stunning designs with our powerful and intuitive photo editing tools. Whether you're a professional designer or just starting out, our platform provides everything you need to bring your creative vision to life.</p>
-      <Hero />
-      <div className="product-grid">
-        {products.map(product => (
-          <div key={product.id} className="product-card">
-            <div className="product-image">{product.type.toUpperCase()}</div>
-            <div className="product-info">
-              <div className="product-title">{product.name}</div>
+      {/* Hero Section */}
+      <section className="hero-section">
+        <div className="hero-container">
+          <div className="hero-content">
+            <div className="hero-text">
+              <h1 className="hero-title" style={{color: 'white'}}>Transform Your Space With Custom Signs</h1>
+              <p className="hero-subtitle" style={{color: 'white'}}>Elevate your brand with eye-catching displays that leave a lasting impression</p>
+              <button className="cta-button">Get Started →</button>
             </div>
-            <div className="product-actions">
-              <button className="action-icon heart-icon"><HeartIcon /></button>
-              <button className="action-icon cart-icon"><CartIcon /></button>
+            <div className="hero-visual">
+              <div className="hero-grid">
+                <div className="hero-box box-1"></div>
+                <div className="hero-box box-2"></div>
+                <div className="hero-box box-3"></div>
+                <div className="hero-box box-4"></div>
+              </div>
             </div>
           </div>
-        ))}
-      </div>
+        </div>
+      </section>
+
+      {/* Product Grid */}
+      <section className="products-section">
+        <div className="section-container">
+          <h2 className="section-title">Popular Templates</h2>
+          <div className="product-grid">
+            {products.map(product => (
+              <div key={product.id} className="product-card">
+                <div className="product-image">{product.type.toUpperCase()}</div>
+                <div className="product-info">
+                  <div className="product-title">{product.name}</div>
+                </div>
+                <div className="product-actions">
+                  <button className="action-icon heart-icon"><HeartIcon /></button>
+                  <button className="action-icon cart-icon"><CartIcon /></button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <Features />
       <FAQ />
       <footer className="footer">
