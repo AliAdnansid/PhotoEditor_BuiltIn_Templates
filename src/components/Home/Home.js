@@ -20,6 +20,10 @@ function Home() {
     { id: 10, name: 'Brochure Template', type: 'brochure' },
     { id: 11, name: 'Menu Design', type: 'menu' },
     { id: 12, name: 'Newsletter Template', type: 'newsletter' },
+    ,
+    // { id: 13, name: 'Brochure Template', type: 'brochure' },
+    // { id: 14, name: 'Menu Design', type: 'menu' },
+    // { id: 15, name: 'Newsletter Template', type: 'newsletter' },
   ];
 
   return (

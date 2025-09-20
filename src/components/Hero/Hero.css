@@ -1,33 +1,66 @@
 .hero-section {
-  background: linear-gradient(to right, #6187c4, #223f7c);
+  width: 100vw; /* Take full viewport width */
+  min-width: 100%;
+  margin-left: calc(-50vw + 50%); /* Remove parent padding/margin if needed */
+  margin-right: calc(-50vw + 50%);
+  min-height: 400px;
+  background: linear-gradient(to right, #6fa5fc, #3167db);
   color: #ffffff;
-  padding: 4rem;
-  margin:  auto;
-  border-radius: inherit;
+  border-radius: 0; /* Remove inherit if you want square corners */
+  box-sizing: border-box;
+}
+
+/* Responsive fix for mobile */
+@media (max-width: 600px) {
+  .hero-section {
+    margin-left: 0;
+    margin-right: 0;
+    border-radius: 0;
+  }
+  .hero-container {
+    flex-direction: column;
+    margin: 1rem 0.5rem;
+  }
+  .hero-grid {
+    margin-left: 0;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
 }
 
 .hero-container {
-  max-width: 4000px;
-  margin: auto;
-  padding: 0 1rem;
+  display: flex;
+  margin: 2rem;
+  max-width: 100%;
+  align-items: center;
+  /* margin: auto; */
+  /* padding: 0 1rem; */
   border-radius: 2%;
+  color: #ffffff;
+  /* max-width: fit-content; */
 }
 
 .hero-content {
   display: flex;
-  align-items: center;
+  align-items: start;
+  /* max-width: fit-content; */
+  width: 100%;
+  color: #ffffff;
   justify-content: space-between;
 }
 
 .hero-text {
   flex: 1;
   max-width: 36rem;
+  color: #ffffff;
+  
 }
 
 .hero-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 1rem;
+  color: #ffffff;
 }
 
 .hero-subtitle {
@@ -70,7 +103,7 @@
 }
 
 .hero-box {
-  background: rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(8px);
   border-radius: 0.5rem;
   padding: 1rem;
@@ -83,3 +116,5 @@
 .hero-box.short {
   height: 6rem;
 }
+
+

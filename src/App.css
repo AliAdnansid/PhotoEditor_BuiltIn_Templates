@@ -1,6 +1,6 @@
 body {
   min-height: 100vh;
-  background: #7b8187 !important;
+  background: #5694d3 !important;
 }
 
 #root {
@@ -8,24 +8,27 @@ body {
 }
 
 .App {
-  padding: 2rem;
-  height: 100%;
+  /* padding: 2rem; */
+  /* height: 100%; */
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items:self-start;
 }
 
 .navigation {
   display: flex;
   gap: 1rem;
-  margin-bottom: 2rem;
+  /* margin-bottom: 2rem; */
   width: 100%;
   justify-content: space-between;
   align-items: center;
-  background: linear-gradient(135deg, #2c3e50, #4a6491);
+  background: linear-gradient(135deg, #4777a8, #4a6491);
   padding: 0.5rem 1rem;
-  border-radius: 1rem;
+  /* border-radius: 1rem; */
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  top: 0;
+  z-index: 1000;
+  position: sticky;
 }
 
 .nav-button {
@@ -73,12 +76,12 @@ body {
 
 .content {
   width: 100%;
-  height: calc(100vh - 120px);
+  /* height: calc(100vh - 120px); */
   display: flex;
-  justify-content: center;
+  justify-content:left;
   overflow: hidden;
-  padding: 0 1rem;
-  box-sizing: border-box;
+  /* padding: 0 1rem; */
+  box-sizing:content-box;
 }
 
 .nav-links {
